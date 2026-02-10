@@ -26,8 +26,8 @@
 Para escribir tipografia es muy parecido a la estrategia usada en Whatsapp.
 Esto esta en **negritas** y esta palabra esta en _cursivas_.
 
-...
-'def sumar(a, b)
+```
+def sumar(a, b)
 	prinf(a+b)
-'
-... 
+```
+ 
